@@ -7,6 +7,8 @@ A pin move is recorded here, not in decisions/.
 
 ### Changed
 
+- The repository and its site moved with their organisation, now named Demolombe: `github.com/demolombe/ai-augmented-legal-agent`
+  and https://demolombe.github.io/ai-augmented-legal-agent/. GitHub redirects the repository's old address, not the site's.
 - The licence of new code: AGPL-3.0-or-later from decision 0002; what is published stays Apache-2.0.
 
 ### Added
@@ -15,7 +17,7 @@ A pin move is recorded here, not in decisions/.
   quotations of eight words or more that appear in none of the texts the agent was given. The skill and the card name it.
 
 - The site: Quarto renders the README and every page, with the standard's stylesheet at its pin, and `pages.yml`
-  publishes it to https://tewf.github.io/ai-augmented-legal-agent/ on every push to master, as the family's other members do.
+  publishes it to https://demolombe.github.io/ai-augmented-legal-agent/ on every push to master, as the family's other members do.
 
 - Pinned reader-ergonomics v1.24.2 (`65e4247`), at the repository's start: the standard's pin, link, changelog and
   decision-record checks.

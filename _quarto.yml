@@ -12,7 +12,7 @@ project:
 
 website:
   title: "AI-augmented legal agent: the jurist's secretary"
-  site-url: "https://tewf.github.io/ai-augmented-legal-agent/"
+  site-url: "https://demolombe.github.io/ai-augmented-legal-agent/"
   repo-url: "https://github.com/demolombe/ai-augmented-legal-agent"
   repo-branch: master
   repo-actions: [source, issue]

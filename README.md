@@ -98,6 +98,6 @@ This agent's is in [agent/README.md](agent/README.md).
 
 ## Licence
 
-Code published before [decision 0002](decisions/0002-new-code-under-agpl-published-code-stays-apache.md) stays under the [Apache License 2.0](LICENSE);
-code added since opens with `SPDX-License-Identifier: AGPL-3.0-or-later` and is under the
-[GNU AGPL 3.0 or later](LICENSES/AGPL-3.0-or-later.txt). Prose under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
+Code under the [GNU AGPL 3.0 or later](LICENSE) since [decision 0003](decisions/0003-one-licence-for-the-code-agpl.md): whoever offers a
+modified version as a network service must offer its source. Versions published before that decision stay
+available under the [Apache License 2.0](LICENSES/Apache-2.0.txt). Prose under [CC BY 4.0](LICENSES/CC-BY-4.0.txt).

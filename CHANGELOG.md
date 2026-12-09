@@ -9,7 +9,8 @@ A pin move is recorded here, not in decisions/.
 
 - The repository and its site moved with their organisation, now named Demolombe: `github.com/demolombe/ai-augmented-legal-agent`
   and https://demolombe.github.io/ai-augmented-legal-agent/. GitHub redirects the repository's old address, not the site's.
-- The licence of new code: AGPL-3.0-or-later from decision 0002; what is published stays Apache-2.0.
+- The licence of the code: AGPL-3.0-or-later for the whole repository from decision 0003, which replaces 0002.
+  Versions published before it stay available under Apache-2.0.
 
 ### Added
 

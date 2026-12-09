@@ -3,7 +3,7 @@
 **Decision:** code added after this record is merged is licensed AGPL-3.0-or-later; every file published before it, on
 any branch, stays under Apache-2.0, edits included. Prose stays under CC BY 4.0.
 
-**Status:** accepted, 2026-11-17; the cut is the commit that merges this record. **Shape:** [decision record](https://github.com/Tewf/reader-ergonomics-software-design/blob/7fe39f8/shapes/decision-record.md).
+**Status:** superseded by [0003](0003-one-licence-for-the-code-agpl.md), 2026-12-09; accepted, 2026-11-17; the cut is the commit that merges this record. **Shape:** [decision record](https://github.com/Tewf/reader-ergonomics-software-design/blob/7fe39f8/shapes/decision-record.md).
 **Proposed in:** an audit of what the public repositories give away, read by the maintainer.
 
 ## Context

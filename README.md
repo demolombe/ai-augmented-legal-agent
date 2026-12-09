@@ -1,6 +1,6 @@
 # AI-augmented legal agent
 
-[![Checks against reader-ergonomics](https://github.com/Tewf/ai-augmented-legal-agent/actions/workflows/checks.yml/badge.svg)](https://github.com/Tewf/ai-augmented-legal-agent/actions/workflows/checks.yml)
+[![Checks against reader-ergonomics](https://github.com/demolombe/ai-augmented-legal-agent/actions/workflows/checks.yml/badge.svg)](https://github.com/demolombe/ai-augmented-legal-agent/actions/workflows/checks.yml)
 
 A role a language model fills for a company: keeping its legal constraints. Each constraint is one line, with its
 article read at the source. An open point gets a temporary measure that lets the work go on, and one answerable
@@ -62,8 +62,8 @@ digraph legal_agent {
 
 | Repository | What it gives this one |
 |---|---|
-| [law-oracle](https://github.com/Tewf/law-oracle/tree/26c95ee) | a statute written as code, a verdict with its trace; the agent quotes a verdict as a question, never as a finding |
-| [ai-augmented-law-oracle](https://github.com/Tewf/ai-augmented-law-oracle) | a model's encoding of a statute, accepted only at zero disagreement |
+| [law-oracle](https://github.com/demolombe/law-oracle/tree/26c95ee) | a statute written as code, a verdict with its trace; the agent quotes a verdict as a question, never as a finding |
+| [ai-augmented-law-oracle](https://github.com/demolombe/ai-augmented-law-oracle) | a model's encoding of a statute, accepted only at zero disagreement |
 | [ai-augmented-data-gathering](https://github.com/Tewf/ai-augmented-data-gathering/blob/f1767a9/skills/gather-data/SKILL.md) | the gather-data skill: when a search for what applies may stop |
 
 It has a repository of its own because the role needs attention of its own ([decision 0001](decisions/0001-a-repository-of-its-own.md)).

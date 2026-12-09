@@ -43,7 +43,7 @@ Each has its prompt in `prompts/`; follow the one the task asks for.
   - an authority's guidance: its own site, by a plain request.
   Save each text read with its hash, and log it in `readings.csv` beside the register, whose header stays in English:
   `url,read_on,route,file,sha256`; a file path is absolute, or the text is copied beside the register. A text you have not read is written "not read", never paraphrased from memory.
-- **A statute written as code** may be asked through [law-oracle](https://github.com/Tewf/law-oracle/tree/26c95ee),
+- **A statute written as code** may be asked through [law-oracle](https://github.com/demolombe/law-oracle/tree/26c95ee),
   once the statute is encoded there; nothing is encoded for these companies yet. Its verdict is quoted with its trace
   and becomes a question for the respondent, never a finding of yours.
 - **Never conclude.** No sentence says that something is legal, illegal, allowed, compliant or forbidden as your own
